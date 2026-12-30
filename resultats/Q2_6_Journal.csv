@@ -1,0 +1,5 @@
+"Operation","Avant","Apres","Decision"
+"Doublons",10000,6779,"Retirer les copies identiques"
+"Âge",6779,4654,"Garder les 20 ans et plus"
+"Valeurs manquantes",4654,4654,"Imputer seulement TotChol par sa médiane"
+"Valeurs atypiques",4654,4654,"Conserver les cas plausibles"
